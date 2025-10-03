@@ -1,0 +1,73 @@
+{
+  "navbar": {
+    "navbar_title": "FAITH JOURNEY",
+    "navbar_home": "Beranda",
+    "navbar_tours": "Tour",
+    "navbar_preparation": "Persiapan",
+    "navbar_profile": "Profile",
+    "navbar_contact": "Kontak",
+    "navbar_testimonial": "Testimoni"
+  },
+  "header": {
+    "header_title": "Jelajahi Tempat Suci, Perkuat Iman Anda",
+    "header_paragraph": "Bersama PT. FAITH JOURNEY, kami akan memandu Anda dalam perjalanan spiritual yang tak terlupakan seumur hidup."
+  },
+  "featured_tours": {
+    "featured_tours_title": "Paket Tour Religi Terbaik",
+    "featured_tours_desc": "Paket tour religi terbaik untuk mengunjungi tempat-tempat suci di Yerusalem, Betlehem, Galilea, dan Petra.",
+    "data_tours": [
+      {
+        "id": 1,
+        "title": "Perjalanan Iman ke Tanah Perjanjian",
+        "location": "Israel & Yordania",
+        "duration": "10 Hari 9 Malam",
+        "description": "Rasakan pengalaman spiritual mendalam mengunjung tempat-tempat suci di Yerusalem, Betlehem, Galilea, dan Petra.",
+        "price": "Rp.3.500.000",
+        "book_now_button": "Pesan Sekarang"
+      },
+      {
+        "id": 2,
+        "title": "Perjalanan Iman ke Roma",
+        "location": "Italia",
+        "duration": "10 Hari 9 Malam",
+        "description": "Rasakan pengalaman spiritual mendalam mengunjung tempat-tempat suci di Yerusalem, Betlehem, Galilea, dan Petra.",
+        "price": "Rp.3.500.000",
+        "book_now_button": "Pesan Sekarang"
+      },
+      {
+        "id": 3,
+        "title": "Menyentuh Kasih Bunda Maria di Lourdes",
+        "location": "Prancis & Spanyol",
+        "duration": "10 Hari 9 Malam",
+        "description": "Rasakan pengalaman spiritual mendalam mengunjung tempat-tempat suci di Yerusalem, Betlehem, Galilea, dan Petra.",
+        "price": "Rp.3.500.000",
+        "book_now_button": "Pesan Sekarang"
+      }
+    ]
+  },
+  "schedule": {
+    "schedule_title": "Jadwal Keberangkatan",
+    "table_package": "Paket Jalanan",
+    "table_departure_date": "Tanggal Keberangkatan",
+    "table_status": "Status",
+    "table_action": "Aksi",
+    "data_package": [
+      {
+        "id": 1,
+        "package": "Perjalanan Iman Ke Tanah Perjanjian",
+        "package_date": "15 Oktober 2026",
+        "status_limited": true,
+        "status_content": "Tersedia",
+        "action_detail": "Lihat Detail"
+      },
+      {
+        "id": 2,
+        "package": "Perjalanan Iman Ke Roma",
+        "package_date": "20 November 2026",
+        "status_limited": true,
+        "status_content": "Tersedia",
+        "action_detail": "Lihat Detail"
+      }
+    ]
+  }
+}

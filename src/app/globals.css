@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@plugin "daisyui";
+
+@theme {
+  --color-primary-500: #1e40af;
+  --color-primary-300: #60a5fa;
+  --color-tosca: #2d9596;
+  --color-tosca-gelap: #265073;
+  --color-abu: #f1f1f1;
+  --color-abu-gelap: #555;
+  --color-putih: #ffffff;
+  --color-hitam: #333;
+}
+
+@keyframes translatex {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0%);
+  }
+}
+
+.animate-translatex {
+  animation: translatex 50s linear infinite;
+}
+
+/* ::-webkit-scrollbar {
+  display: none;
+} */
+
+/* remove scroll bar */
+* {
+  scrollbar-width: none;
+}

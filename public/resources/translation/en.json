@@ -1,0 +1,73 @@
+{
+  "navbar": {
+    "navbar_title": "FAITH JOURNEY",
+    "navbar_home": "Home",
+    "navbar_tours": "Tours",
+    "navbar_preparation": "Preparation",
+    "navbar_profile": "Profile",
+    "navbar_contact": "Contact",
+    "navbar_testimonial": "Testimonials"
+  },
+  "header": {
+    "header_title": "Explore Holy Sites, Strengthen Your Faith",
+    "header_paragraph": "With PT. FAITH JOURNEY, we will guide you on a spiritual journey of a lifetime."
+  },
+  "featured_tours": {
+    "featured_tours_title": "Our Featured Tour Packages",
+    "featured_tours_desc": "Our featured tour packages to visit holy sites in Jerusalem, Bethlehem, Galilee, and Petra.",
+    "data_tours": [
+      {
+        "id": 1,
+        "title": "Faith Journey to the Promised Land",
+        "location": "Israel & Jordan",
+        "duration": "10 Days 9 Nights",
+        "description": "Experience a profound spiritual journey visiting holy sites in Jerusalem, Bethlehem, Galilee, and Petra.",
+        "price": "$220,00",
+        "book_now_button": "Book Now"
+      },
+      {
+        "id": 2,
+        "title": "Faith Journey to Rome",
+        "location": "Italy",
+        "duration": "10 Days 9 Nights",
+        "description": "Experience a profound spiritual journey visiting holy sites in Jerusalem, Bethlehem, Galilee, and Petra.",
+        "price": "$220,00",
+        "book_now_button": "Book Now"
+      },
+      {
+        "id": 3,
+        "title": "Faith Journey to Lourdes",
+        "location": "France & Spain",
+        "duration": "10 Days 9 Nights",
+        "description": "Experience a profound spiritual journey visiting holy sites in Jerusalem, Bethlehem, Galilee, and Petra.",
+        "price": "$220,00",
+        "book_now_button": "Book Now"
+      }
+    ]
+  },
+  "schedule": {
+    "schedule_title": "Schedule",
+    "table_package": "Package",
+    "table_departure_date": "Departure Date",
+    "table_status": "Status",
+    "table_action": "Action",
+    "data_package": [
+      {
+        "id": 1,
+        "package": "Tour to the Promised Land",
+        "package_date": "15 Oktober 2026",
+        "status_limited": true,
+        "status_content": "Available",
+        "action_detail": "View Detail"
+      },
+      {
+        "id": 2,
+        "package": "Tour to the Rome",
+        "package_date": "20 November 2026",
+        "status_limited": true,
+        "status_content": "Available",
+        "action_detail": "View Detail"
+      }
+    ]
+  }
+}
